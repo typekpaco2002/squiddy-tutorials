@@ -1,0 +1,124 @@
+{
+  "brand": {
+    "name": "SC Tweaks",
+    "product": "Squiddy 4.0",
+    "tagline": "One iPhone. Infinite virtual iPhones.",
+    "website": "https://sctweaks.com",
+    "websiteRepo": "https://github.com/typekpaco2002/squiddy-web",
+    "telegram": "https://t.me/sctweaksinfo",
+    "telegramHandle": "@sctweaksinfo"
+  },
+  "promoVideo": {
+    "id": "squiddy-promo",
+    "title": "Squiddy 4.0 — Commercial (1080p60)",
+    "webRootFilename": "squiddy-promo.mp4",
+    "releaseUrl1080p60": "https://github.com/typekpaco2002/squiddy-tutorials/releases/download/v1.0/squiddy-promo.mp4",
+    "releaseUrl720p": "https://github.com/typekpaco2002/squiddy-tutorials/releases/download/v1.0/squiddy-promo-720p.mp4"
+  },
+  "tutorials": [
+    {
+      "id": "palera1n",
+      "remotionCompositionId": "TutPalera1n",
+      "title": "How to Jailbreak iPhone 8 / 8 Plus / X with palera1n (Mac + Windows)",
+      "shortTitle": "palera1n (iPhone 8 · 8 Plus · X)",
+      "durationSeconds": 308.66,
+      "durationFormatted": "5:08",
+      "fps": 30,
+      "loudness": "-14 LUFS",
+      "files": {
+        "video1080p": "videos/tut_palera1n.mp4",
+        "video720p": "videos/tut_palera1n_720p.mp4",
+        "poster": "posters/tut_palera1n_poster.jpg",
+        "description": "docs/palera1n_description.md",
+        "transcript": "docs/palera1n_transcript.txt",
+        "releaseUrl1080p": "https://github.com/typekpaco2002/squiddy-tutorials/releases/download/v1.0/tut_palera1n.mp4",
+        "releaseUrl720p": "https://github.com/typekpaco2002/squiddy-tutorials/releases/download/v1.0/tut_palera1n_720p.mp4"
+      },
+      "compatibility": {
+        "squiddyModels": ["iPhone 8", "iPhone 8 Plus", "iPhone X"],
+        "alsoSupported": ["iPhone 6s", "iPhone 6s Plus", "iPhone SE (1st gen)", "iPhone 7", "iPhone 7 Plus"],
+        "ios": "iOS 15.0 or newer",
+        "type": "semi-tethered (rootless)",
+        "caveats": [
+          "Passcode must be turned off and stays off while jailbroken (no lock screen, Touch ID, Face ID, or Apple Pay on A11).",
+          "On iOS 16, if a passcode was ever set before, Erase All Content and Settings is required first; pick Don't Use Passcode during restore.",
+          "Use a USB-A to Lightning cable (USB-C to Lightning can fail in DFU; use a USB-C to USB-A adapter on USB-C Macs).",
+          "Turn Automatic Updates off and never update iOS."
+        ]
+      },
+      "commands": {
+        "macInstall": "sudo /bin/sh -c \"$(curl -fsSL https://static.palera.in/scripts/install.sh)\"",
+        "runRootless": "palera1n -l"
+      },
+      "links": {
+        "palera1nSite": "https://palera.in",
+        "palera1nReleases": "https://github.com/palera1n/palera1n/releases",
+        "palen1xLatest": "https://github.com/palera1n/palen1x/releases/latest",
+        "ventoyLatest": "https://github.com/ventoy/Ventoy/releases/latest",
+        "bitlockerKey": "https://aka.ms/myrecoverykey",
+        "cfwGuide": "https://ios.cfw.guide/installing-palera1n/"
+      },
+      "chapters": [
+        { "time": "0:00", "seconds": 0, "title": "Intro" },
+        { "time": "0:17", "seconds": 17, "title": "Compatible iPhones (8, 8 Plus, X · iOS 15+)" },
+        { "time": "0:36", "seconds": 36, "title": "Before you start (5 things to check)" },
+        { "time": "1:46", "seconds": 106, "title": "Mac: Install & run palera1n" },
+        { "time": "2:26", "seconds": 146, "title": "Windows: Boot palen1x from a USB stick (Ventoy)" },
+        { "time": "3:39", "seconds": 219, "title": "DFU mode & troubleshooting" },
+        { "time": "4:25", "seconds": 265, "title": "Install Sileo on the iPhone" },
+        { "time": "4:41", "seconds": 281, "title": "Semi-tethered reboot note & Squiddy setup" }
+      ]
+    },
+    {
+      "id": "dopamine",
+      "remotionCompositionId": "TutDopamine",
+      "title": "How to Jailbreak iPhone XS – 15 Pro Max with Dopamine (Mac + Windows)",
+      "shortTitle": "Dopamine (iPhone XS → 15 Pro Max)",
+      "durationSeconds": 230.67,
+      "durationFormatted": "3:50",
+      "fps": 30,
+      "loudness": "-14 LUFS",
+      "files": {
+        "video1080p": "videos/tut_dopamine.mp4",
+        "video720p": "videos/tut_dopamine_720p.mp4",
+        "poster": "posters/tut_dopamine_poster.jpg",
+        "description": "docs/dopamine_description.md",
+        "transcript": "docs/dopamine_transcript.txt",
+        "releaseUrl1080p": "https://github.com/typekpaco2002/squiddy-tutorials/releases/download/v1.0/tut_dopamine.mp4",
+        "releaseUrl720p": "https://github.com/typekpaco2002/squiddy-tutorials/releases/download/v1.0/tut_dopamine_720p.mp4"
+      },
+      "compatibility": {
+        "matrix": [
+          { "devices": "iPhone XS → 15 Pro Max (all A12–A17)", "ios": "15.0 – 17.3.1", "supported": true },
+          { "devices": "iPhone XS, XR, 11, 11 Pro, 11 Pro Max, SE (2020)", "ios": "17.4 – 18.7.1", "supported": true },
+          { "devices": "iPhone 11, 11 Pro, 11 Pro Max, SE (2020)", "ios": "26.0 – 26.0.1", "supported": true },
+          { "devices": "Newer iOS versions", "ios": "unsupported", "supported": false },
+          { "devices": "iPhone 16 and newer", "ios": "none", "supported": false }
+        ],
+        "type": "semi-untethered (rootless)",
+        "sileoPackages": ["ElleKit", "PreferenceLoader"],
+        "caveats": [
+          "Windows Sideloadly requires Apple's classic iTunes & iCloud installers (links on sideloadly.io), NOT the Microsoft Store versions.",
+          "Developer Mode appears in Settings > Privacy & Security only AFTER sideloading Dopamine.ipa.",
+          "With a free Apple ID, Dopamine stays signed for 7 days (jailbreak stays active until reboot; after 7 days + reboot, re-sideload from PC first, or use TrollStore permanently on iOS 15.0–16.6.1)."
+        ]
+      },
+      "links": {
+        "dopamineDownload": "https://ellekit.space/dopamine",
+        "sideloadly": "https://sideloadly.io",
+        "trollstoreGuide": "https://ios.cfw.guide/installing-dopamine/",
+        "cfwSideloadlyGuide": "https://ios.cfw.guide/installing-dopamine-sideloadly/"
+      },
+      "chapters": [
+        { "time": "0:00", "seconds": 0, "title": "Intro" },
+        { "time": "0:16", "seconds": 16, "title": "Check your iOS version & compatibility table" },
+        { "time": "0:58", "seconds": 58, "title": "Back up & download Dopamine (.ipa)" },
+        { "time": "1:09", "seconds": 69, "title": "Install Dopamine with Sideloadly (Mac & Windows)" },
+        { "time": "2:05", "seconds": 125, "title": "Enable Developer Mode & Trust your Apple ID" },
+        { "time": "2:30", "seconds": 150, "title": "Run the Dopamine jailbreak" },
+        { "time": "2:46", "seconds": 166, "title": "Install ElleKit & PreferenceLoader in Sileo" },
+        { "time": "3:07", "seconds": 187, "title": "7-day signing, TrollStore & Squiddy setup" }
+      ]
+    }
+  ]
+}

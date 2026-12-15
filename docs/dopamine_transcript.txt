@@ -1,0 +1,17 @@
+iPhone XS up to the 15 Pro Max, and you want Squiddy on it? Then this is your jailbreak, Dopamine. It's an app on the phone: you install it from a Mac or a Windows PC once, and the jailbreak itself is one tap. Every step is on screen, let's start.
+
+First, check your iOS version, Settings, General, About, and compare it with this table. Short version: iOS 15 to 17.3.1 works on all of them. XS, XR, 11, 11 Pro, 11 Pro Max and SE 2020 also work up to 18.7.1, and the 11s and the SE 2020 also on 26.0 and 26.0.1. Newer than that, there's no jailbreak right now, and iPhone 16 or newer, no jailbreak at all. And don't update, the version you have is the version you can jailbreak. Turn automatic updates off, Settings, General, Software Update, Automatic Updates, both off.
+
+Back up the phone first. Then get Dopamine: go to ellekit.space/dopamine and click Download .ipa. That's the official place, nowhere else.
+
+To put it on the phone you need Sideloadly, it signs the app with an Apple ID. On Windows, one thing first: Sideloadly needs iTunes and iCloud from Apple's classic installers, the links are on sideloadly.io, not the Microsoft Store versions, those don't work with it. If the Store version is already on the PC, uninstall it first. Then download Sideloadly for Mac or Windows, install it, open it. Plug in the phone, tap Trust on the phone if it asks. Drag the Dopamine.ipa file into the window, type your Apple ID into the field, and click Start. It asks for your password, and with two-factor you get a code on the phone, type it in. If you don't want to type your main Apple ID into it, make a free second Apple ID, it works the same. In like a minute it says Done, and Dopamine is on your home screen. With a free Apple ID the app is valid for seven days, I'll show you what that means at the end.
+
+Now tap Dopamine on the phone. On iOS 16 or newer it says Developer Mode required. Settings, Privacy & Security, scroll all the way down, Developer Mode, turn it on, the phone restarts, then tap Turn On and enter your passcode. Tap Dopamine again, it says Untrusted Developer. Settings, General, VPN & Device Management, tap your Apple ID, tap Trust.
+
+Now open Dopamine and tap Jailbreak. The screen can go black and come back, that's normal. After like thirty seconds the phone resprings and Sileo is on your home screen. That's it, you're jailbroken. If it fails, restart the phone, open Dopamine right away and tap Jailbreak again.
+
+Dopamine is done, now two packages every tweak needs. Open Sileo, Sources, ElleKit, All Categories, ElleKit, Get. Then Search, PreferenceLoader, Get. Tap the Queued bar at the bottom, Confirm. When it's done, tap Reboot Device, that's a userspace reboot, you stay jailbroken. The taps are on screen.
+
+Two things to know. Dopamine is semi-untethered: if the phone restarts, open Dopamine, tap Jailbreak, done, no computer. And the seven days: after a week the Dopamine app stops opening. The jailbreak stays on until the phone restarts, but once it restarts, it's computer first, Sideloadly, same steps, then Jailbreak. If you're on iOS 15 to 16.6.1 there's a permanent way through TrollStore, that guide is linked below. And never update iOS.
+
+Now the phone is ready for Squiddy. Message us on Telegram, the handle is on screen, you get your license and the setup there. iPhone 8 or X? The palera1n video is linked below. See you there.
